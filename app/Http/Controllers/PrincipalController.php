@@ -7,26 +7,47 @@ use Illuminate\Http\Request;
 class PrincipalController extends Controller
 {
     /**
-     * Show the Missão, Chef page.
+     * Exibe a página "Sobre Nós".
+     *
+     * @return \Illuminate\View\View
      */
-    public function chef()
+    public function sobreNos()
     {
-        return view('chef');
+        return view('sobreNos');
     }
 
     /**
-     * Show the Meu Primeiro Cartão de Visita Online page.
+     * Exibe a página "Contato" com o formulário.
+     *
+     * @return \Illuminate\View\View
      */
-    public function card()
+    public function contato()
     {
-        return view('card');
+        return view('contato');
     }
 
     /**
-     * Show the Meu Primeiro Perfil Online page.
+     * Recebe os dados do formulário de contato e os exibe na tela.
+     *
+     * @param  \Illuminate\Http\Request  $request
+     * @return string
      */
-    public function profile()
+    public function salvarContato(Request $request)
     {
-        return view('profile');
+        // Aqui, o Laravel já coloca os dados do formulário na variável $request.
+        // Você pode acessar os dados pelo nome do campo do formulário.
+        $nome = $request->input('nome');
+        $email = $request->input('email');
+        $telefone = $request->input('telefone');
+        $mensagem = $request->input('mensagem');
+
+        // Retorna uma string com todos os dados para exibir na tela.
+        // Isso cumpre o requisito de forma simples e direta.
+        return "
+            Nome: {$nome} <br>
+            E-mail: {$email} <br>
+            Telefone: {$telefone} <br>
+            Mensagem: {$mensagem}
+        ";
     }
 }

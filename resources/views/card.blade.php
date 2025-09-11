@@ -2,9 +2,9 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Estudante de tecnologia">
+    <meta name="description" content="Atividade 05 - Complete seu Formulario">
     <meta name="author" content="Stella Oliveira">
-    <title>Seu Nome Aqui</title>
+    <title>Stella Oliveira</title>
 </head>
 <body>
     <header>
@@ -12,8 +12,9 @@
     </header>
 
     <main>
-        <p>Olá! Meu nome é Stella e estou em treinamento para aprender tecnologia, é um prazer!</p>
+        <p>Olá, eu Stella e minha dupla Miguel Duque estamos cursando desenvolvimento de sistema, muito prazer!!</p>
         <p>Contato: stella.oliveira.crz@gmail.com</p>
+        <p>Contato: igrejairmao132@gmail.com<p>
     </main>
 
     <footer>
